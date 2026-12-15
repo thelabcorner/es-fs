@@ -1,0 +1,91 @@
+{
+  "repo": "es-fs",
+  "title": "ESFS",
+  "subtitle": "Byte-aware file systems.",
+  "description": "A directory opens into layered folders while a payload moves through its hierarchy.",
+  "versions": {
+    "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
+    "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
+  },
+  "viewBox": [
+    0,
+    0,
+    1200,
+    400
+  ],
+  "duration": 8000,
+  "fps": 16,
+  "svgSha256": "fc9ed25035f6f88378d9bd9286d3bd8e26b967880f5e85d0c69b20f860f61921",
+  "stillSha256": "ebca17ff0f96ec34467e52709d1213d1fffde663e821115bad8d3a48e6457d18",
+  "sieveReport": {
+    "strategy": "hybrid",
+    "objective": "playback",
+    "width": 216,
+    "height": 156,
+    "columns": 216,
+    "rows": 156,
+    "cells": 33696,
+    "intervals": 128,
+    "sampleCount": 4346784,
+    "durationMs": 8000,
+    "fps": 16,
+    "bytes": 1798005,
+    "staticCells": 24673,
+    "dynamicCells": 9023,
+    "changedCells": 57766,
+    "loopSeamCells": 0,
+    "cohorts": 5395,
+    "tracks": 330,
+    "paths": 331,
+    "geometryCopies": 63942,
+    "selectionScore": 3149685,
+    "candidateBytes": {
+      "cohorts": 1986540,
+      "intervals": 1383922,
+      "dyadic": 2707872,
+      "hybrid": 1798005
+    },
+    "candidateMetrics": {
+      "cohorts": {
+        "bytes": 1986540,
+        "tracks": 5395,
+        "paths": 5396,
+        "geometryCopies": 9023,
+        "score": 24084460
+      },
+      "intervals": {
+        "bytes": 1383922,
+        "tracks": 2129,
+        "paths": 2130,
+        "geometryCopies": 33550,
+        "score": 10104306,
+        "peakVisibleTracks": 686
+      },
+      "dyadic": {
+        "bytes": 2707872,
+        "tracks": 254,
+        "paths": 255,
+        "geometryCopies": 98565,
+        "score": 3748256,
+        "peakVisibleTracks": 7
+      },
+      "hybrid": {
+        "bytes": 1798005,
+        "tracks": 330,
+        "paths": 331,
+        "geometryCopies": 63942,
+        "score": 3149685,
+        "peakVisibleTracks": 44
+      }
+    },
+    "skippedCandidates": [
+      "frames"
+    ],
+    "skipReasons": {
+      "frames": "byte lower bound"
+    },
+    "frameError": "zero at sampled grid states",
+    "continuousError": "not certified"
+  },
+  "phasorReport": null
+}

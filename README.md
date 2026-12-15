@@ -1,6 +1,11 @@
 <div align="center">
 
-# ESFS: Synchronous byte-aware File and Folder I/O for Adobe ExtendScript (ES3)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-hero/hero-still.svg">
+  <img src="assets/readme-hero/hero.svg" alt="ESFS. Byte-aware file systems. A directory opens into layered folders while a payload moves through its hierarchy." width="100%">
+</picture>
+
+Synchronous byte-aware File and Folder I/O for Adobe ExtendScript (ES3)
 
 ## ExtendScript File System = E.S.FS
 
