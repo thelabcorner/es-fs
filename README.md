@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-hero/hero-still.svg">
-  <img src="assets/readme-hero/hero.svg" alt="ESFS. Byte-aware file systems. A directory opens into layered folders while a payload moves through its hierarchy." width="100%">
+  <img src="assets/readme-hero/hero.svg" alt="ESFS. Byte-aware file systems. A file is read and copied to a destination; the two resulting artwork previews are identical. Transfer progress represents copied bytes, not a scaling or artwork-edit operation." width="100%">
 </picture>
 
 Synchronous byte-aware File and Folder I/O for Adobe ExtendScript (ES3)

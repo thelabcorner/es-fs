@@ -2,7 +2,7 @@
   "repo": "es-fs",
   "title": "ESFS",
   "subtitle": "Byte-aware file systems.",
-  "description": "A directory opens into layered folders while a payload moves through its hierarchy.",
+  "description": "A file is read and copied to a destination; the two resulting artwork previews are identical. Transfer progress represents copied bytes, not a scaling or artwork-edit operation.",
   "versions": {
     "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
     "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
@@ -13,69 +13,69 @@
     1200,
     400
   ],
-  "duration": 8000,
+  "duration": 10000,
   "fps": 16,
-  "svgSha256": "fc9ed25035f6f88378d9bd9286d3bd8e26b967880f5e85d0c69b20f860f61921",
-  "stillSha256": "ebca17ff0f96ec34467e52709d1213d1fffde663e821115bad8d3a48e6457d18",
+  "svgSha256": "fd631b37034eaf50b8b8dc6a15e3160b89f53b4a268b2f168572e5f91a1def34",
+  "stillSha256": "c8e362422431e135dda5d1ce2cb8f63d55aa02381361a30a09c0b17204d5a73c",
   "sieveReport": {
-    "strategy": "hybrid",
+    "strategy": "cohorts",
     "objective": "playback",
-    "width": 216,
-    "height": 156,
-    "columns": 216,
-    "rows": 156,
-    "cells": 33696,
-    "intervals": 128,
-    "sampleCount": 4346784,
-    "durationMs": 8000,
+    "width": 320,
+    "height": 224,
+    "columns": 320,
+    "rows": 224,
+    "cells": 71680,
+    "intervals": 160,
+    "sampleCount": 11540480,
+    "durationMs": 10000,
     "fps": 16,
-    "bytes": 1798005,
-    "staticCells": 24673,
-    "dynamicCells": 9023,
-    "changedCells": 57766,
+    "bytes": 259686,
+    "staticCells": 67251,
+    "dynamicCells": 4429,
+    "changedCells": 8858,
     "loopSeamCells": 0,
-    "cohorts": 5395,
-    "tracks": 330,
-    "paths": 331,
-    "geometryCopies": 63942,
-    "selectionScore": 3149685,
+    "cohorts": 82,
+    "tracks": 82,
+    "paths": 83,
+    "geometryCopies": 4429,
+    "selectionScore": 595558,
     "candidateBytes": {
-      "cohorts": 1986540,
-      "intervals": 1383922,
-      "dyadic": 2707872,
-      "hybrid": 1798005
+      "cohorts": 259686,
+      "intervals": 259768,
+      "dyadic": 864103,
+      "hybrid": 320942
     },
     "candidateMetrics": {
       "cohorts": {
-        "bytes": 1986540,
-        "tracks": 5395,
-        "paths": 5396,
-        "geometryCopies": 9023,
-        "score": 24084460
+        "bytes": 259686,
+        "tracks": 82,
+        "paths": 83,
+        "geometryCopies": 4429,
+        "score": 595558
       },
       "intervals": {
-        "bytes": 1383922,
-        "tracks": 2129,
-        "paths": 2130,
-        "geometryCopies": 33550,
-        "score": 10104306,
-        "peakVisibleTracks": 686
+        "bytes": 259768,
+        "tracks": 82,
+        "paths": 83,
+        "geometryCopies": 4429,
+        "score": 595640,
+        "peakVisibleTracks": 82
       },
       "dyadic": {
-        "bytes": 2707872,
-        "tracks": 254,
-        "paths": 255,
-        "geometryCopies": 98565,
-        "score": 3748256,
-        "peakVisibleTracks": 7
+        "bytes": 864103,
+        "tracks": 86,
+        "paths": 87,
+        "geometryCopies": 26301,
+        "score": 1216359,
+        "peakVisibleTracks": 6
       },
       "hybrid": {
-        "bytes": 1798005,
-        "tracks": 330,
-        "paths": 331,
-        "geometryCopies": 63942,
-        "score": 3149685,
-        "peakVisibleTracks": 44
+        "bytes": 320942,
+        "tracks": 107,
+        "paths": 108,
+        "geometryCopies": 6451,
+        "score": 759214,
+        "peakVisibleTracks": 57
       }
     },
     "skippedCandidates": [
@@ -87,5 +87,138 @@
     "frameError": "zero at sampled grid states",
     "continuousError": "not certified"
   },
-  "phasorReport": null
+  "phasorReport": {
+    "status": "exact",
+    "guarantee": "structural-under-preconditions-not-browser-certified",
+    "effects": [
+      {
+        "target": "story-motion-1",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-4",
+        "property": "width",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-5",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      }
+    ],
+    "bytes": 3354
+  },
+  "design": {
+    "revision": 4,
+    "language": "NCM Illustrator-inspired semantic workflow",
+    "conceptualNotProtocolTrace": true,
+    "semanticDescription": "A file is read and copied to a destination; the two resulting artwork previews are identical. Transfer progress represents copied bytes, not a scaling or artwork-edit operation.",
+    "artboard": [
+      320,
+      224
+    ],
+    "visibleText": "title and subtitle only",
+    "timeline": {
+      "in": [
+        0.1,
+        0.25
+      ],
+      "out": [
+        0.63,
+        0.75
+      ],
+      "event": [
+        0.25,
+        0.62
+      ],
+      "result": [
+        0.63,
+        0.82
+      ],
+      "traces": [
+        {
+          "points": [
+            [
+              152,
+              111
+            ],
+            [
+              169,
+              111
+            ]
+          ],
+          "start": 0.27,
+          "end": 0.58
+        }
+      ]
+    },
+    "proof": {
+      "invariant": "source and destination preview geometry identical"
+    },
+    "stillPhase": 0.6625,
+    "cellPitch": 1
+  }
 }
