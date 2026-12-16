@@ -15,6 +15,9 @@ const bundlePath = BUNDLE.replace(/\\/g, '/').replace(/"/g, '\\"');
 writeFileSync(PROBE, [
   '#target illustrator',
   '(function () {',
+  '  var g=$.global,names=["ESFS","ESPAK","ESPACK","ESB64","__ESPAK_LIBRARIES__","atob","btoa"],saved=[],i;',
+  '  for(i=0;i<names.length;i++)saved[i]=[Object.prototype.hasOwnProperty.call(g,names[i]),g[names[i]]];',
+  '  var folders=ExternalObject.searchFolders;try {',
   '  $.global["ESFS"] = null;',
   '  $.global["ESPAK"] = null;',
   '  $.global["ESB64"] = null;',
@@ -28,9 +31,9 @@ writeFileSync(PROBE, [
   '  try {',
   '    check("globals", !!F && !!P && $.global.ESPAK === P && !!$.global.ESB64);',
   '    var libs = typeof P.libraryList === "function" ? P.libraryList() : [];',
-  '    check("manifest v2 dependency order", P.version === "0.5.0" && libs.length === 2 && libs[0].id === "esb64" && libs[1].id === "esfs");',
+  '    check("manifest v2 dependency order", P.version === "0.5.1" && libs.length === 2 && libs[0].id === "esb64" && libs[1].id === "esfs");',
   '    check("payload", P.config.payloads.length === 1 && P.config.payloads[0].name === "ESFSNative");',
-  '    check("shared accel", P.config.accel && P.config.accel.name === "ESB64Native" && P.config.accel.version === "2");',
+  '    check("shared accel", P.config.accel && P.config.accel.name === "ESB64Native" && P.config.accel.version === "3");',
   '    check("auto espack", F.espack && F.espack.ok === true);',
   '    var s = F["native"].status();',
   '    check("adopted", s.loaded === true && s.source === "espack" && s.owned === false && s.abiRevision === 1);',
@@ -55,6 +58,7 @@ writeFileSync(PROBE, [
   '  try { if (source && source.exists) source.remove(); } catch (ignoreSource) {}',
   '  try { if (root && root.exists) root.remove(); } catch (ignoreRoot) {}',
   '  return out.toSource();',
+  '  } finally {ExternalObject.searchFolders=folders;for(i=names.length-1;i>=0;i--){try{if(saved[i][0])g[names[i]]=saved[i][1];else delete g[names[i]];}catch(e){}}}',
   '}());'
 ].join('\n'), 'utf8');
 

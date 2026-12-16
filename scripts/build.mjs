@@ -113,7 +113,7 @@ async function buildAccel() {
   if (!existsSync(payloadDll)) return accelSkip('native release DLL missing; run npm run native:build');
   if (!existsSync(ESB64_ACCEL)) return accelSkip('current ESB64Native accelerator missing; build ../esb64 native first');
   var esb64ManifestPath = join(ROOT, '..', 'esb64', 'dist', 'ESB64.manifest.json');
-  if (!existsSync(esb64ManifestPath)) return accelSkip('current ESB64 v2 manifest missing; build ../esb64 first');
+  if (!existsSync(esb64ManifestPath)) return accelSkip('current ESB64 manifest missing; build ../esb64 first');
 
   var loaderOut = join(DIST, '.esfs-accel-bundle.jsx');
   var manifestOut = join(DIST, 'ESFS.manifest.json');
@@ -129,6 +129,8 @@ async function buildAccel() {
   var espackLibraries = await import(new URL('../../espack/espack-libraries.mjs', import.meta.url).href);
   var payloadBytes = readFileSync(payloadDll);
   var accelBytes = readFileSync(ESB64_ACCEL);
+  var upstream = esb64Manifest.accel;
+  if (!upstream || !Buffer.from(upstream.b64, 'base64').equals(accelBytes) || !esb64Manifest.libraries.some(function(l){return l.id==='esb64'&&l.version===esb64Package.version;})) throw new Error('ESB64 manifest, package and DLL identity mismatch');
   var library = espackLibraries.libraryFromFile({
     id: 'esfs', version: packageInfo.version, global: 'ESFS', path: join(DIST, 'ESFS.facade.jsx'),
     requires: [{ id: 'esb64', range: '^' + esb64Package.version }],
@@ -141,8 +143,7 @@ async function buildAccel() {
     bundleName: 'esfs', cacheDir: '',
     payloads: [{ name: 'ESFSNative', version: '1', len: payloadBytes.length,
       b64: payloadBytes.toString('base64'), fileName: 'ESFSNative_v1.dll' }],
-    accel: { name: 'ESB64Native', version: '2', len: accelBytes.length,
-      b64: accelBytes.toString('base64'), fileName: 'ESB64Native_v2.dll' },
+    accel: upstream,
     libraries: [library], entries: [{ id: 'esfs', range: '=' + packageInfo.version }],
     capabilities: [{ id: 'esfs.native', provider: 'esfs', mode: 'required', payloads: ['ESFSNative'], accel: null }]
   });
